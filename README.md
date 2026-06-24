@@ -67,7 +67,7 @@ Telegram Command Received
 ## 🚀 Built By
 
 **Rodiyyah Yusuf** — Automation & AI Workflow Specialist  
-🔗 [Portfolio](https://rodiyahautom8.lovable.app/) · [GitHub](https://github.com/rodiyyahyusuf-svg) · [Upwork](https://www.upwork.com)
+🔗 [Portfolio](https://rodiyahautom8.lovable.app/) · [GitHub](https://github.com/rodiyyahyusuf-svg) · [Upwork](https://www.upwork.com/freelancers/~019bd5ec550205ff1c)
 
 ---
 
